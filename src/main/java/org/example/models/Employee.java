@@ -14,6 +14,16 @@ public class Employee {
 
     }
 
+    public Employee(String line){
+        String[] employeeInfo = line.split("\\|");
+
+        this.id = Integer.parseInt(employeeInfo[0]);
+        this.name = employeeInfo[1];
+        this.hoursWorked = Double.parseDouble(employeeInfo[2]);
+        this.payRate = Double.parseDouble(employeeInfo[3]);
+
+    }
+
     public int getId() {
         return id;
     }
